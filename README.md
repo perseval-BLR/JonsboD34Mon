@@ -1,5 +1,7 @@
 # Jonsbo D34 Mon
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval/donate) [![Support the project](https://img.shields.io/badge/Support_the_project-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval)
+
 An **experimental**, lightweight, standalone alternative to JONSBO's *PC Monitor All* for the **JONSBO D34** case screen:
 time, CPU temperature (with the bar), GPU temperature, CPU load and CPU clock.
 
